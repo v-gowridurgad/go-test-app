@@ -22,7 +22,7 @@ jobs:
         id: repeat-go
         uses: v-gowridurgad/setup-go@PR-722
         with:
-          go-version: "1.26"
+          go-version: "1.25"
       
       - name: Test version
         run: |
