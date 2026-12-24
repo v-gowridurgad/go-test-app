@@ -29,7 +29,7 @@ jobs:
           echo "First cache hit: ${{ steps.repeat-go.outputs.cache-hit }}"
           go version
           go mod download
-          go run .
+       
       - name: Again setup go with different path
         id: second-go
         uses: v-jitenderpalsingh/setup-go@test-cache-restore
@@ -47,4 +47,4 @@ jobs:
           echo "Second cache hit: ${{ steps.second-go.outputs.cache-hit }}"
           go version
           go mod download
-          go run .
+        
