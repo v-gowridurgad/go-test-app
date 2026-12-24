@@ -16,7 +16,7 @@ jobs:
       - name: setup go
         uses: v-gowridurgad/setup-go@PR-722
         with:
-          go-version-file: go.mod
+          go-version-file: "1.27"
 
       - name: Again setup go
         id: repeat-go
