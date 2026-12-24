@@ -1,6 +1,6 @@
 name: Test722
 
-on: [push, workflow_dispatch]
+on: [workflow_dispatch]
 
 jobs:  
   test-v7:
@@ -11,16 +11,16 @@ jobs:
         os: [ubuntu-latest, windows-latest]
     steps:
       - name: Checkout
-        uses: actions/checkout@main
+        uses: actions/checkout@v7
 
       - name: setup go
-        uses: v-jitenderpalsingh/setup-go@test-cache-restore
+        uses: v-gowridurgad/setup-go@PR-722
         with:
           go-version-file: go.mod
 
       - name: Again setup go
         id: repeat-go
-        uses: v-jitenderpalsingh/setup-go@test-cache-restore
+        uses: v-gowridurgad/setup-go@PR-722
         with:
           go-version: "1.27"
       
@@ -47,4 +47,3 @@ jobs:
           echo "Second cache hit: ${{ steps.second-go.outputs.cache-hit }}"
           go version
           go mod download
-        
