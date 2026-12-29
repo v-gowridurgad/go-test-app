@@ -15,13 +15,13 @@ jobs:
 
       - name: setup go
         id: first-go
-        uses: v-jitenderpalsingh/setup-go@test-cache-restore
+        uses: v-jitenderpalsingh/setup-go@test-skip-path
         with:
           go-version-file: go.mod
 
       - name: Again setup go (same cache)
         id: repeat-go
-        uses: v-jitenderpalsingh/setup-go@test-cache-restore
+        uses: v-jitenderpalsingh/setup-go@test-skip-path
         with:
           go-version: 1.26
 
@@ -35,7 +35,7 @@ jobs:
 
       - name: Again setup go with different path
         id: second-go
-        uses: v-jitenderpalsingh/setup-go@test-cache-restore
+        uses: v-jitenderpalsingh/setup-go@test-skip-path
         with:
           go-version-file: go.mod
         env:
