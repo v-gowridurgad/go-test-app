@@ -37,7 +37,7 @@ jobs:
         id: second-go
         uses: v-jitenderpalsingh/setup-go@test-skip-path
         with:
-          go-version-file: go.mod
+          go-version-file: 1.26
         env:
           GOMODCACHE: ${{ runner.temp }}/go-probe/mod
           GOCACHE: ${{ runner.temp }}/go-probe/build
